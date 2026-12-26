@@ -1,5 +1,7 @@
 # APP family evolution: orthologues, paralogues and conserved residues
 
+> **Provided as is, without warranty; use at your own risk.** See the [legal notice](#legal-notice).
+
 Comparative analysis of the amyloid precursor protein (APP) family from *C. elegans* APL-1 to human APP, including the vertebrate paralogues APLP1 and APLP2.
 
 ![Overview](figures/fig7_overview_with_zooms.png)
@@ -97,3 +99,40 @@ All 26 reviewed human integrin subunits (18 α, 8 β) were scanned for NPxY afte
 **Integrins without NPxY:** ITGB2 (it has NPLF/NPKF instead), ITGB4, ITGB8 and all α subunits.
 
 These motifs are compared with APP's NPTY (N759) in `figures/fig9_integrin_NPxY_ref_APP.png`.
+
+## Legal notice
+
+### Licence
+
+This repository is released under the [GNU General Public License v3.0](LICENSE). Its sections 15 to 17 disclaim warranty
+and limit liability. The notice here supplements them, as section 7(a) of the licence allows; it does not restrict the
+rights the licence gives you.
+
+### No warranty
+
+The code, data, figures and text in this repository are provided **"as is" and "as available", without warranty of any kind**, express, implied or statutory,
+including any warranty of merchantability, fitness for a particular purpose, accuracy, completeness, title or
+non-infringement. There is no promise that they are free of errors, will keep working, or will be supported or updated.
+You use them at your own risk.
+
+### Limitation of liability
+
+To the fullest extent permitted by applicable law, the author and contributors are not liable for any claim, damages
+or other liability, whether in contract, tort (including negligence) or otherwise, arising from or connected with
+this repository or its use. This includes direct, indirect, incidental, special and consequential damages, and loss of data,
+profits, time or research results, even if the possibility of such damage was known.
+
+Nothing in this notice excludes or limits liability that cannot be excluded or limited by law, such as liability for
+intent or gross negligence, or takes away mandatory consumer rights. If part of this notice is found invalid, the rest
+stays in force.
+
+### Research use, not medical advice
+
+This analysis is intended for research and education. It is not a medical device, has not been validated for clinical or diagnostic
+use, and is not medical advice. Do not use it to make decisions about anyone's health or treatment. Check
+results independently before relying on or publishing them.
+
+### Data and third-party material
+
+Sequences come from UniProt and remain subject to its terms. This project is not affiliated with or endorsed by UniProt
+or the authors of the software used.
